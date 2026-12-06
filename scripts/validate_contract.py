@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Repository contract checks for ARX UI Spec v2.0.0."""
+"""Repository contract checks for ARX UI Spec v2.0.1."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED_SKILL_VERSION = "2.0.0"
+EXPECTED_SKILL_VERSION = "2.0.1"
 CONFIDENCE_VALUES = {"EXACT", "INFERRED", "ESTIMATED", "UNKNOWN"}
 
 

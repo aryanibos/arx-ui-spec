@@ -20,6 +20,15 @@ https://www.figma.com/design/{file-key}/{file-name}?node-id={node-id}
 
 Older or alternate Figma URL forms may use another file-type segment. Parse the file key and node ID from the URL when available instead of depending on the human-readable file name.
 
+Legacy and prototype URL shapes use the same parsing rule:
+
+```text
+https://www.figma.com/file/{file-key}/{file-name}?node-id={node-id}
+https://www.figma.com/proto/{file-key}/{file-name}?node-id={node-id}
+```
+
+A `/proto/` link is a prototype view: treat it as a rendered view, not as node metadata, unless the environment returns source data for it.
+
 ## Access order
 
 When given a Figma URL, resolve it using the strongest available source in this order:

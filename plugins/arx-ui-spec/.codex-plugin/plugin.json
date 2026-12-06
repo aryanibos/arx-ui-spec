@@ -1,6 +1,6 @@
 {
   "name": "arx-ui-spec",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Turn Figma links, Figma exports, and screenshots into implementation-ready UI specs, design tokens, component maps, and visual QA guidance for AI coding agents.",
   "author": {
     "name": "Arya Isnaidi",

@@ -8,7 +8,7 @@
 
 From visual reference to implementation-ready UI specification.
 
-[![Version](https://img.shields.io/badge/version-2.0.0-111827)](https://github.com/aryanibos/arx-ui-spec/releases)
+[![Version](https://img.shields.io/badge/version-2.0.1-111827)](https://github.com/aryanibos/arx-ui-spec/releases)
 [![commit activity](https://img.shields.io/github/commit-activity/m/aryanibos/arx-ui-spec?label=commit%20activity)](https://github.com/aryanibos/arx-ui-spec/commits/main)
 [![issues](https://img.shields.io/github/issues/aryanibos/arx-ui-spec?label=issues)](https://github.com/aryanibos/arx-ui-spec/issues)
 [![pull requests](https://img.shields.io/github/issues-pr/aryanibos/arx-ui-spec?label=pull%20requests)](https://github.com/aryanibos/arx-ui-spec/pulls)
@@ -419,6 +419,10 @@ docs/ui-specs/{feature}/qa/round-N.md
 
 ```text
 .
+├── assets/
+│   ├── arx-ui-spec-banner.png
+│   └── arx-ui-spec-social-preview.jpg
+│
 ├── skills/arx-ui-spec/
 │   ├── SKILL.md
 │   └── references/
@@ -434,6 +438,9 @@ docs/ui-specs/{feature}/qa/round-N.md
 ├── schemas/
 │   └── design-spec.schema.json
 │
+├── scripts/
+│   └── validate_contract.py
+│
 ├── examples/login-screen/
 │   ├── design-spec.json
 │   └── design-spec.md
@@ -444,6 +451,7 @@ docs/ui-specs/{feature}/qa/round-N.md
 │
 ├── .agents/plugins/marketplace.json
 ├── .github/workflows/validate.yml
+├── .gitignore
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── LICENSE
@@ -477,7 +485,7 @@ The Codex plugin packages an intentionally mirrored copy and CI verifies that th
 
 ## Versioning
 
-Current stable version: **`2.0.0`**
+Current stable version: **`2.0.1`**
 
 ```text
 v2.0.x  Backward-compatible fixes and clarifications

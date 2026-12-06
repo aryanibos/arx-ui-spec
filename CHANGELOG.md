@@ -4,6 +4,20 @@ All notable changes to ARX UI Spec are documented here.
 
 The project follows Semantic Versioning for product behavior and uses major versions for material distribution-policy changes that affect downstream users.
 
+## [2.0.1] - 2026-12-06
+
+### Fixed
+
+- Added decision gates to `skills/arx-ui-spec/SKILL.md`: the skill now asks instead of silently deciding when no visual source is supplied, when the mode or compare roles are ambiguous, when the only source would leave key values mostly `ESTIMATED` or `UNKNOWN`, and once before appending the managed `.gitignore` block.
+- Added the skill `version` (`2.0.1`) and `license` to the `SKILL.md` frontmatter, matching the ARX family convention; the frontmatter `description` is now double-quoted as required.
+- Clarified legacy `/file/` and prototype `/proto/` Figma URL shapes in `references/figma-link-input.md`; prototype links are treated as rendered views unless source tooling returns metadata.
+- Corrected the README repository structure tree to include `assets/`, `scripts/`, and `.gitignore`.
+
+### Notes
+
+- Version `2.0.0` is now `2.0.1` in the JSON Schema default, the login-screen example, the Codex plugin manifest, and the contract validator, keeping all version references consistent.
+- The `v2.0.0` tag (27 Sep 2026) predates the October 2026 hardening commits on `main`; tag this release so the tagged version includes them.
+
 ## [2.0.0] - 2026-09-27
 
 ### Hardening — 2026-10-07

@@ -1,6 +1,8 @@
 ---
 name: arx-ui-spec
-description: Cross-agent UI specification skill for analyzing Figma links, Figma exports, screenshots, and visual references into implementation-ready UI specs, design tokens, component maps, and visual QA guidance. Use when the user asks to specify one UI screen, infer a shared design system from multiple screens, or compare an approved design against an implementation.
+description: "Cross-agent UI specification skill for analyzing Figma links, Figma exports, screenshots, and visual references into implementation-ready UI specs, design tokens, component maps, and visual QA guidance. Use when the user asks to specify one UI screen, infer a shared design system from multiple screens, or compare an approved design against an implementation."
+version: "2.0.1"
+license: "LicenseRef-ARX-Source-Available-1.0"
 ---
 
 # ARX UI Spec
@@ -25,6 +27,18 @@ If the user does not name a mode, infer it from the task:
 - one design image or one target Figma node → `screen`
 - multiple related design screens/frames → `system`
 - design/reference + implementation → `compare`
+
+## Decision gates
+
+Ask the user instead of silently deciding when the choice changes the outcome:
+
+- **No visual source.** If the user asks for a specification but supplies no Figma link, export, screenshot, or repository source, ask for one instead of inventing a design.
+- **Ambiguous mode.** If the inputs could plausibly be `screen`, `system`, or `compare`, ask which mode applies instead of guessing.
+- **Ambiguous compare roles.** If it is unclear which image is the approved reference and which is the implementation, ask rather than assuming.
+- **Low-confidence source.** If the only source is a raster image or rendered view and the key values would be mostly `ESTIMATED` or `UNKNOWN`, say so and ask whether to proceed with a low-confidence spec or wait for a richer source.
+- **Repository side effects.** Confirm once before appending the managed `.gitignore` block to a repository that does not already have equivalent rules.
+
+If the user says to proceed without asking, note the assumption in the output and continue.
 
 ## Supported input sources
 
